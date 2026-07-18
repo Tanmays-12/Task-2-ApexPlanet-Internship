@@ -76,4 +76,4 @@ README.md
 
 ## Author
 
-**Rashmita Perumanla**
+**Tanmay Krishna Sattiraju**
